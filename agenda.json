@@ -1,225 +1,128 @@
 {
     "sports": [
         {
-            "id": "american-football",
-            "name": "American Football",
-            "icon": "🏈",
+            "id": "football",
+            "name": "Football",
+            "icon": "⚽",
             "leagues": [
                 {
-                    "name": "NFL",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/0z0j131793688031.png",
+                    "name": "MLS",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/dqo6r91549878326.png",
                     "image": "",
                     "background": "",
                     "events": [
                         {
-                            "title": "Eagles vs Cowboys",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-11-27T16:30:00-05:00",
+                            "title": "New England vs Philadelphia Union",
+                            "league": "MLS",
+                            "code": "",
+                            "time": "2026-12-02T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 1,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/vul3pv1784759955.jpg",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/n98pji1771753341.jpg",
                             "logo": "",
-                            "homeTeam": "Eagles",
-                            "awayTeam": "Cowboys",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/76ew3c1784718447.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png/medium",
+                            "homeTeam": "New England",
+                            "awayTeam": "Philadelphia Union",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/1ula2l1639493143.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/gyznyo1602103682.png/medium",
                             "imageMode": "banner",
-                            "duration": 180,
+                            "duration": 130,
                             "extraTime": 0,
                             "status": "",
                             "note": "",
                             "servers": [
                                 {
-                                    "name": "Canal 5 MX",
-                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "FHD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.ibb.co/V310Z0q/canal5.png",
-                                    "clearkey": {
-                                        "keyId": "d695093ea3e66d75a4d213a3e2cbf360",
-                                        "key": "01be3f645e89a067d2786c295f68dde4"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                },
-                                {
-                                    "name": "ESPN 6",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Despn6",
+                                    "name": "MLS",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dmls1",
                                     "type": "iframe",
                                     "quality": "HD",
                                     "active": true,
                                     "languages": [],
                                     "customLanguages": "",
                                     "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 6 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2MzEwODg1Iiwic2lwIjoiMTU5LjI2LjEyMi4xNSIsInBhdGgiOiIvbGl2ZS9jNmVkcy9OaWNrX0pyL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiOTZiMjNiZWExZTVlNDRkOSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.FDJrXS5MlyEUPYeLC2CWA0NrYEt09L56yO5Zjhj8MBsy4DT3i25mFLpxIo9g8XoHiaKhdRHtik_TZkP7OgZ5xA==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
-                                    "type": "clearkey",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/dk8AYkV.png",
-                                    "clearkey": {
-                                        "keyId": "fdac9b45f19959b848f498c8efe15d12",
-                                        "key": "c2a6e7acabc370ef792ffacc5e2610a9"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "Fox ONE",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxone2",
-                                    "type": "iframe",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "FOX Deportes",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxdeportes",
-                                    "type": "iframe",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "FOX DEPORTES HD",
-                                    "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.ibb.co/qkfX5Wc/FOX-Deportes.png",
-                                    "clearkey": {
-                                        "keyId": "d1a163914db8ffad2c3e94f979896a0d",
-                                        "key": "9728800a3959aafdd5b0bcfbf3768811"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
                                 }
                             ],
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475539-dallas-cowboys-vs-philadelphia-eagles"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635053-new-england-revolution-vs-philadelphia-union"
                         },
                         {
-                            "title": "Chiefs vs Bills",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-11-27T20:20:00-05:00",
+                            "title": "St. Louis City vs Los Angeles FC",
+                            "league": "MLS",
+                            "code": "",
+                            "time": "2026-12-02T20:30:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 4,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ot0vpc1784759956.jpg",
+                            "agendaOrder": 14,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/8you941771753344.jpg",
                             "logo": "",
-                            "homeTeam": "Chiefs",
-                            "awayTeam": "Bills",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j4r1tn1784714823.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/n58gp51784720929.png/medium",
+                            "homeTeam": "St. Louis City",
+                            "awayTeam": "Los Angeles FC",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/22wanp1674118724.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7nbj2a1602103638.png/medium",
                             "imageMode": "banner",
-                            "duration": 180,
+                            "duration": 130,
                             "extraTime": 0,
                             "status": "",
                             "note": "",
                             "servers": [
                                 {
-                                    "name": "ESPN 5",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Despn5",
+                                    "name": "MLS",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dmls2",
                                     "type": "iframe",
                                     "quality": "HD",
                                     "active": true,
                                     "languages": [],
                                     "customLanguages": "",
                                     "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2MzEwODg1Iiwic2lwIjoiMTU5LjI2LjEyMi4xNSIsInBhdGgiOiIvbGl2ZS9jNmVkcy9OaWNrX0pyL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiOTZiMjNiZWExZTVlNDRkOSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.FDJrXS5MlyEUPYeLC2CWA0NrYEt09L56yO5Zjhj8MBsy4DT3i25mFLpxIo9g8XoHiaKhdRHtik_TZkP7OgZ5xA==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                                    "type": "clearkey",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
-                                    "clearkey": {
-                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
-                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "Fox ONE",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxone4",
-                                    "type": "iframe",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Telemundo",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dtelemundo",
-                                    "type": "iframe",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Telemundo HD",
-                                    "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_telemundo/dash/viya_telemundo.mpd",
-                                    "type": "clearkey",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://r2.thesportsdb.com/images/media/channel/logo/mq2tu41660762188.png",
-                                    "clearkey": {
-                                        "keyId": "a0954e4858cc2c0e7e4c85cc57ccb5d3",
-                                        "key": "fef591636b2732d9624bdfd624dddcc5"
-                                    },
-                                    "referer": "https://www.telemundo.com/",
-                                    "origin": "https://www.telemundo.com",
-                                    "userAgent": ""
                                 }
                             ],
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475540-buffalo-bills-vs-kansas-city-chiefs"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635054-st.-louis-city-sc-vs-los-angeles-fc"
+                        },
+                        {
+                            "title": "SJ Earthquakes vs Houston Dynamo",
+                            "league": "MLS",
+                            "code": "",
+                            "time": "2026-12-02T22:00:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 16,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SJ Earthquakes",
+                            "awayTeam": "Houston Dynamo",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "MLS",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dmls3",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
                         }
                     ],
                     "flagCode": "",
                     "flagUrl": "",
                     "leagueId": ""
-                }
-            ]
-        },
-        {
-            "id": "football",
-            "name": "Football",
-            "icon": "⚽",
-            "leagues": [
+                },
                 {
                     "name": "Brasileirão",
                     "logo": "https://r2.thesportsdb.com/images/media/league/badge/lywv7t1766787179.png",
@@ -227,18 +130,18 @@
                     "background": "",
                     "events": [
                         {
-                            "title": "São Paulo vs Remo",
+                            "title": "Flamengo vs Chapecoense",
                             "league": "Brasileirão",
                             "code": "",
-                            "time": "2026-11-27T18:00:00-05:00",
+                            "time": "2026-12-02T19:30:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 2,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/swqxgv1769684293.jpg",
+                            "agendaOrder": 3,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/s2mtvx1769684333.jpg",
                             "logo": "",
-                            "homeTeam": "São Paulo",
-                            "awayTeam": "Remo",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/u36jfy1579341655.png/medium",
+                            "homeTeam": "Flamengo",
+                            "awayTeam": "Chapecoense",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/syptwx1473538074.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/wy0e1i1765900601.png/medium",
                             "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
@@ -277,7 +180,510 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398559-s%c3%a3o-paulo-vs-remo"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398565-flamengo-vs-chapecoense"
+                        },
+                        {
+                            "title": "RB Bragantino vs Fluminense",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 4,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "RB Bragantino",
+                            "awayTeam": "Fluminense",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 2 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere2",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 2 🇧🇷",
+                                    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "9dc40460c93087aea84d6315f08ecb64",
+                                        "key": "f69c8d4624fddff4ca89bd0b31bdc4a7"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "Palmeiras vs Coritiba",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 5,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/mfz2ln1784872096.jpg",
+                            "logo": "",
+                            "homeTeam": "Palmeiras",
+                            "awayTeam": "Coritiba",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ywwsyu1473538050.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 3 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere3",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 3 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "d23f7433798a652a7d4f6791d9e1036c",
+                                        "key": "4942eebd598b5727c5cc484cc62b52e8"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398567-palmeiras-vs-coritiba"
+                        },
+                        {
+                            "title": "Grêmio vs Mirassol",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 6,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/yx27si1769684337.jpg",
+                            "logo": "",
+                            "homeTeam": "Grêmio",
+                            "awayTeam": "Mirassol",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/uvpwyt1473538089.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 4 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere4",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 4 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "e23365c2ad97870c871712b73f0d6195",
+                                        "key": "58709c714320bb862dbd07270df81c94"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398566-gr%c3%aamio-vs-mirassol"
+                        },
+                        {
+                            "title": "Santos vs Botafogo",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 7,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/51m8851769684366.jpg",
+                            "logo": "",
+                            "homeTeam": "Santos",
+                            "awayTeam": "Botafogo",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j8xk9g1679447486.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bs5mbw1733004596.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 5 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere5",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 5 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "332f62eb3cae824e98a4124da29a7d31",
+                                        "key": "d1698cda3d040f9051125a61745b596b"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398569-santos-vs-botafogo"
+                        },
+                        {
+                            "title": "Remo vs Corinthians",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 8,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/7ajvae1769684362.jpg",
+                            "logo": "",
+                            "homeTeam": "Remo",
+                            "awayTeam": "Corinthians",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/u36jfy1579341655.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/vvuvps1473538042.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 6 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere6",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 6 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "561baa89676c89c1d047e1852ba01c09",
+                                        "key": "a8c157826dfdf1299a329b77e2ab6a1a"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398568-remo-vs-corinthians"
+                        },
+                        {
+                            "title": "Bahia vs Atlético Mineiro",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 9,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/0o256s1769684322.jpg",
+                            "logo": "",
+                            "homeTeam": "Bahia",
+                            "awayTeam": "Atlético Mineiro",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xuvtsv1473539308.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/x5lixs1743742872.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 7 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere7",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "PREMIER 7 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Logotipo_do_Premiere_%282017%29.svg/3840px-Logotipo_do_Premiere_%282017%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "9ee352aac7ed8ee1cb42cfdf322b1cb0",
+                                        "key": "053d635fc90e175881bef26cd29f371e"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398562-bahia-vs-atl%c3%a9tico-mineiro"
+                        },
+                        {
+                            "title": "Athletico-PR vs São Paulo",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 10,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/z2sqyb1769684318.jpg",
+                            "logo": "",
+                            "homeTeam": "Athletico-PR",
+                            "awayTeam": "São Paulo",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/77dogk1795669667.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Premiere 8 BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dpremiere8",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398561-athletico-paranaense-vs-s%c3%a3o-paulo"
+                        },
+                        {
+                            "title": "Cruzeiro vs Internacional",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 11,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/p2w9nc1769684329.jpg",
+                            "logo": "",
+                            "homeTeam": "Cruzeiro",
+                            "awayTeam": "Internacional",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/upsvvu1473538059.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/c3b8wq1795669610.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "SporTV BR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dsportv1",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "SPORTV 1 🇧🇷",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://i.ibb.co/NKs6v0v/sportv.png",
+                                    "clearkey": {
+                                        "keyId": "51c0ef23b17297e5c01cd7f36dd0a6ce",
+                                        "key": "8823f713ba6fdb9bbe0a2ad82d309a4b"
+                                    },
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398564-cruzeiro-vs-internacional"
+                        },
+                        {
+                            "title": "Vasco da Gama vs Vitória",
+                            "league": "Brasileirão",
+                            "code": "",
+                            "time": "2026-12-02T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 12,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/x9uxcf1769684369.jpg",
+                            "logo": "",
+                            "homeTeam": "Vasco da Gama",
+                            "awayTeam": "Vitória",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ynqlxo1630521109.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Amazon Prime",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Damazon1",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2398570-vasco-da-gama-vs-vit%c3%b3ria"
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": "",
+                    "leagueId": ""
+                },
+                {
+                    "name": "Liga BetPlay",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/sdz1351580833297.png",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "Atlético Nacional vs Santa Fe",
+                            "league": "Liga BetPlay",
+                            "code": "COL",
+                            "time": "2026-12-02T20:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 13,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/i412cd1675412621.jpg",
+                            "logo": "",
+                            "homeTeam": "Atlético Nacional",
+                            "awayTeam": "Santa Fe",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/efl4o41576157720.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/16vs771629122765.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Win+ Fútbol",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dwinplus",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "WIN SPORTS + HD",
+                                    "url": "http://181.78.84.78:8910/play/a0gr/index.m3u8",
+                                    "type": "m3u8",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Win_Sports%2B_logo.svg/3840px-Win_Sports%2B_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": null,
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2630941-atl%c3%a9tico-nacional-vs-independiente-santa-fe"
                         }
                     ],
                     "flagCode": "",
@@ -291,54 +697,18 @@
                     "background": "",
                     "events": [
                         {
-                            "title": "Pachuca vs Guadalajara",
+                            "title": "Toluca vs Cruz Azul",
                             "league": "Liga MX",
                             "code": "LIGAMX",
-                            "time": "2026-11-27T20:00:00-05:00",
+                            "time": "2026-12-02T21:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 3,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/r4cfqs1657031300.jpg",
+                            "agendaOrder": 15,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/12r6ab1601923181.jpg",
                             "logo": "",
-                            "homeTeam": "Pachuca",
-                            "awayTeam": "Guadalajara",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/mp1box1593452087.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/k9duyw1747334895.png/medium",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Fox ONE",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxone3",
-                                    "type": "iframe",
-                                    "quality": "HD",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2631055-cd-guadalajara-vs-pachuca"
-                        },
-                        {
-                            "title": "León vs Cruz Azul",
-                            "league": "Liga MX",
-                            "code": "LIGAMX",
-                            "time": "2026-11-27T22:10:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 5,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/lis2sf1784405097.jpg",
-                            "logo": "",
-                            "homeTeam": "León",
+                            "homeTeam": "Toluca",
                             "awayTeam": "Cruz Azul",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/wcd2yi1781543370.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pc9gro1752393439.png/medium",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/wcd2yi1781543370.png/medium",
                             "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
@@ -346,8 +716,157 @@
                             "note": "",
                             "servers": [
                                 {
+                                    "name": "Canal 5 MX",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "FHD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://i.ibb.co/V310Z0q/canal5.png",
+                                    "clearkey": {
+                                        "keyId": "d695093ea3e66d75a4d213a3e2cbf360",
+                                        "key": "01be3f645e89a067d2786c295f68dde4"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
+                                },
+                                {
+                                    "name": "Azteca 7",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dazteca7",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "AZTECA 7 HD",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ep2x5rkrf5/out/v1/4e18b1b6cb5a48e19b5062e782008c4e/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Logo_Azteca_7_2011.svg/1280px-Logo_Azteca_7_2011.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "9850bd2ac5d9089ce920ca127e67aa57",
+                                        "key": "8561d5b02983577886cf1f40aed3a8fe"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
+                                },
+                                {
                                     "name": "Fox ONE",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxone5",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dfoxone7",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "TUDN US",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dtudnus",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "TUDN US FHD",
+                                    "url": "https://tkx.mp.lura.live/rest/v2/mcp/video/univision-tudn?anvack=8Q6d5qd2lubv3MRhZrh9xmoPC9Xzo64n",
+                                    "type": "m3u8",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": null,
+                                    "referer": "",
+                                    "origin": "",
+                                    "userAgent": ""
+                                },
+                                {
+                                    "name": "TUDN MX",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Dtudnmx",
+                                    "type": "iframe",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "TUDN MX FHD",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "HD",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+                                    "clearkey": {
+                                        "keyId": "763ce1ebcaf23502c8cf357c6ef423e1",
+                                        "key": "0c5e6c0820a1ea28753721db00272411"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2634403-toluca-vs-cruz-azul"
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": "",
+                    "leagueId": ""
+                }
+            ]
+        },
+        {
+            "id": "basketball",
+            "name": "Basketball",
+            "icon": "🏀",
+            "leagues": [
+                {
+                    "name": "NBA",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "Grizzlies vs Pistons",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-02T19:00:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 2,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/5xylqk1759234535.jpg",
+                            "logo": "",
+                            "homeTeam": "Grizzlies",
+                            "awayTeam": "Pistons",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png/medium",
+                            "imageMode": "banner",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamx723.sbs%2Fglobal1.php%3Fchannel%3Ddisney14",
                                     "type": "iframe",
                                     "quality": "HD",
                                     "active": true,
@@ -360,7 +879,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2631058-cruz-azul-vs-le%c3%b3n"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601976-detroit-pistons-vs-memphis-grizzlies"
                         }
                     ],
                     "flagCode": "",
@@ -370,5 +889,5 @@
             ]
         }
     ],
-    "updated": "2026-11-27 02:30:41"
+    "updated": "2026-12-02 20:46:38"
 }
