@@ -25,7 +25,7 @@ firebase = pyrebase.initialize_app(firebaseConfig)
 db = firebase.database()
 
 # Configuración de URLs y archivos locales
-AGENDA_JS_URL = "https://deportestvhd.me/eventos.js"
+AGENDA_JS_URL = "https://deportestvhd.si/eventos.js"
 LOCAL_CHANNELS_JSON = "04.json"
 SOURCE_JSON = "source.json"
 CLUB_JSON = "club.json"
