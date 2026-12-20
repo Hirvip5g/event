@@ -1427,7 +1427,7 @@
                 },
                 {
                     "name": "Eredivisie",
-                    "logo": "https://www.thesportsdb.com/images/ico/android-icon-192x192.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1438,13 +1438,13 @@
                             "time": "2026-12-20T08:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 4,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/alb54p1782210073.jpg",
                             "logo": "",
                             "homeTeam": "Feyenoord",
                             "awayTeam": "Twente",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/rsrxrt1473534783.png/medium",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1491,7 +1491,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2489214-feyenoord-vs-twente"
                         },
                         {
                             "title": "Go Ahead Eagles vs Ajax",
@@ -1500,13 +1501,13 @@
                             "time": "2026-12-20T10:45:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 16,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/awhhg21782210073.jpg",
                             "logo": "",
                             "homeTeam": "Go Ahead Eagles",
                             "awayTeam": "Ajax",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png/medium",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1553,7 +1554,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2489215-go-ahead-eagles-vs-ajax"
                         },
                         {
                             "title": "PSV vs PEC Zwolle",
@@ -1562,13 +1564,13 @@
                             "time": "2026-12-20T14:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 29,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/mjht8h1782210070.jpg",
                             "logo": "",
                             "homeTeam": "PSV",
                             "awayTeam": "PEC Zwolle",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png/medium",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1588,7 +1590,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2489211-psv-eindhoven-vs-pec-zwolle"
                         }
                     ],
                     "flagCode": "",
@@ -1597,7 +1600,7 @@
                 },
                 {
                     "name": "Copa de Francia",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/l6fitb1546469041.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1612,8 +1615,8 @@
                             "logo": "",
                             "homeTeam": "Castanet",
                             "awayTeam": "Olympique Marseille",
-                            "homeLogo": "",
-                            "awayLogo": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/54x9101765645492.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png/medium",
                             "imageMode": "",
                             "duration": 130,
                             "extraTime": 0,
@@ -1634,7 +1637,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635049-castanet-vs-marseille"
                         },
                         {
                             "title": "Olympique Lyonnais vs Nancy",
@@ -1647,8 +1651,8 @@
                             "logo": "",
                             "homeTeam": "Olympique Lyonnais",
                             "awayTeam": "Nancy",
-                            "homeLogo": "",
-                            "awayLogo": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ve39pj1547899643.png/medium",
                             "imageMode": "",
                             "duration": 130,
                             "extraTime": 0,
@@ -1693,7 +1697,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635022-lyon-vs-nancy-lorraine"
                         },
                         {
                             "title": "Riviera vs Monaco",
@@ -1765,8 +1770,8 @@
                             "logo": "",
                             "homeTeam": "Lens",
                             "awayTeam": "Reipertswiller",
-                            "homeLogo": "",
-                            "awayLogo": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/4kijdi1793485166.png/medium",
                             "imageMode": "",
                             "duration": 130,
                             "extraTime": 0,
@@ -1811,7 +1816,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635032-lens-vs-reipertswiller"
                         }
                     ],
                     "flagCode": "",
@@ -1831,13 +1837,13 @@
                             "time": "2026-12-20T09:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 7,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/i6h4w51784549409.jpg",
                             "logo": "",
                             "homeTeam": "Brighton & Hove Albion",
                             "awayTeam": "Ipswich Town",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png/medium",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -2006,7 +2012,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2494155-brighton-and-hove-albion-vs-ipswich-town"
                         },
                         {
                             "title": "Sunderland vs Crystal Palace",
@@ -2549,7 +2556,7 @@
                 },
                 {
                     "name": "Superliga de Grecia",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/sni7f51782459204.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -2612,7 +2619,7 @@
                 },
                 {
                     "name": "Super Lig",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/dikktz1785779891.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -2623,13 +2630,13 @@
                             "time": "2026-12-20T11:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 17,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/wtbsiv1786706466.jpg",
                             "logo": "",
                             "homeTeam": "Beşiktaş",
                             "awayTeam": "Rizespor",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/svo05k1776827439.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/t7senr1657195719.png/medium",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -2676,7 +2683,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2527859-be%c5%9fikta%c5%9f-vs-rizespor"
                         }
                     ],
                     "flagCode": "",
@@ -3744,5 +3752,5 @@
             ]
         }
     ],
-    "updated": "2026-12-20 06:36:13"
+    "updated": "2026-12-20 06:51:50"
 }
