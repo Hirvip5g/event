@@ -239,21 +239,21 @@
         "url": "https://www.thesportsdb.com/league/4510-taca-de-portugal",
         "aliases": ["Taca de Portugal"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Eredivisie": {
+        "url": "https://www.thesportsdb.com/league/4337-dutch-eredivisie",
+        "aliases": ["Dutch Eredivisie"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa de Francia": {
+        "url": "https://www.thesportsdb.com/league/4484-coupe-de-france",
+        "aliases": ["Coupe de France"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Superliga de Grecia": {
+        "url": "https://www.thesportsdb.com/league/4336-greek-super-league-1",
+        "aliases": ["Greek Super League 1"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Super Lig": {
+        "url": "https://www.thesportsdb.com/league/4339-turkish-super-lig",
+        "aliases": ["Turkish Super Lig"]
     },
     "demo": {
         "url": "demo",
