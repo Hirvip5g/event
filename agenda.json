@@ -1,221 +1,375 @@
 {
     "sports": [
         {
+            "id": "football",
+            "name": "Football",
+            "icon": "⚽",
+            "leagues": [
+                {
+                    "name": "Primeira Liga",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "Marítimo vs Sporting Braga",
+                            "league": "Primeira Liga",
+                            "code": "POR",
+                            "time": "2026-12-28T13:00:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 1,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/h4vlyw1786719108.jpg",
+                            "logo": "",
+                            "homeTeam": "Marítimo",
+                            "awayTeam": "Sporting Braga",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsports",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DSports FHD",
+                                    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3gg2jnixjn/out/v1/e1840e01f3f14563b66bbb944d5cc54c/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
+                                    "clearkey": {
+                                        "keyId": "f8b207c10f3f76aeba32a360ec52b9e4",
+                                        "key": "afad49d20eb39670e93e371c1d669921"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+                                },
+                                {
+                                    "name": "DSports AR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsportsar",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DSPORTS ARG FHD",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
+                                    "clearkey": {
+                                        "keyId": "4f4c3a9912ea752e88f4497864a1bc8b",
+                                        "key": "278128004fe8c6ffb2cd2a0c154a241a"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2514071-mar%c3%adtimo-vs-braga"
+                        },
+                        {
+                            "title": "Porto vs Nacional",
+                            "league": "Primeira Liga",
+                            "code": "POR",
+                            "time": "2026-12-28T15:45:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 2,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/s282zm1786719106.jpg",
+                            "logo": "",
+                            "homeTeam": "Porto",
+                            "awayTeam": "Nacional",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png/medium",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsports",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DSports FHD",
+                                    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3gg2jnixjn/out/v1/e1840e01f3f14563b66bbb944d5cc54c/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
+                                    "clearkey": {
+                                        "keyId": "f8b207c10f3f76aeba32a360ec52b9e4",
+                                        "key": "afad49d20eb39670e93e371c1d669921"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+                                },
+                                {
+                                    "name": "DSports AR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsportsar",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DSPORTS ARG FHD",
+                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
+                                    "clearkey": {
+                                        "keyId": "4f4c3a9912ea752e88f4497864a1bc8b",
+                                        "key": "278128004fe8c6ffb2cd2a0c154a241a"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2514070-porto-vs-nacional-de-madeira"
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": "",
+                    "leagueId": ""
+                }
+            ]
+        },
+        {
+            "id": "basketball",
+            "name": "Basketball",
+            "icon": "🏀",
+            "leagues": [
+                {
+                    "name": "NBA",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "Pelicans vs Raptors",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-28T19:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 3,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/1zpf2c1759234680.jpg",
+                            "logo": "",
+                            "homeTeam": "Pelicans",
+                            "awayTeam": "Raptors",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png/medium",
+                            "imageMode": "banner",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba1",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602112-toronto-raptors-vs-new-orleans-pelicans"
+                        },
+                        {
+                            "title": "Cavaliers vs Celtics",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-28T20:00:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 4,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/mjuy3f1759233076.jpg",
+                            "logo": "",
+                            "homeTeam": "Cavaliers",
+                            "awayTeam": "Celtics",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4j85bn1667936589.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png/medium",
+                            "imageMode": "banner",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "TNT Sports Premium",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dtntar",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602113-boston-celtics-vs-cleveland-cavaliers"
+                        },
+                        {
+                            "title": "Warriors vs Suns",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-28T21:00:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 6,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zpu2c41759234186.jpg",
+                            "logo": "",
+                            "homeTeam": "Warriors",
+                            "awayTeam": "Suns",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png/medium",
+                            "imageMode": "banner",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba2",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602114-phoenix-suns-vs-golden-state-warriors"
+                        },
+                        {
+                            "title": "Timberwolves vs Nuggets",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-28T22:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 7,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ylelzb1759234401.jpg",
+                            "logo": "",
+                            "homeTeam": "Timberwolves",
+                            "awayTeam": "Nuggets",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png/medium",
+                            "imageMode": "banner",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "TNT Sports Premium",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dtntar",
+                                    "type": "iframe",
+                                    "quality": "720p",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602115-denver-nuggets-vs-minnesota-timberwolves"
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": "",
+                    "leagueId": ""
+                }
+            ]
+        },
+        {
             "id": "american-football",
             "name": "American Football",
             "icon": "🏈",
             "leagues": [
                 {
                     "name": "NFL",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/0z0j131793688031.png",
                     "image": "",
                     "background": "",
                     "events": [
                         {
-                            "title": "Panthers vs Steelers",
+                            "title": "Giants vs Lions",
                             "league": "NFL",
                             "code": "NFL",
-                            "time": "2026-12-27T13:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 1,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Panthers",
-                            "awayTeam": "Steelers",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 5 CL",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn5cl",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn5",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDU5NjEwIiwic2lwIjoiODQuMjMzLjIzNC4yMDkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvTVRWX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiMGVlNzA1ZDUwZTMxZmI0MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODhdfQ==.1xrntniILseqyR1dLIlape-K5aaht25EoZSdRiahc4vqSyXeUoR3vjzByzm-iMdfegHu4hBdzrTZPPCY_tz_pw==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
-                                    "clearkey": {
-                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
-                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Patriots vs Jets",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-12-27T13:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 2,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Patriots",
-                            "awayTeam": "Jets",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 7",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn7",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 7 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDU5NjEwIiwic2lwIjoiODQuMjMzLjIzNC4yMDkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvTVRWX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiMGVlNzA1ZDUwZTMxZmI0MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODhdfQ==.1xrntniILseqyR1dLIlape-K5aaht25EoZSdRiahc4vqSyXeUoR3vjzByzm-iMdfegHu4hBdzrTZPPCY_tz_pw==/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/bWrggk0.png",
-                                    "clearkey": {
-                                        "keyId": "fdac9b45f19959b848f498c8efe15d12",
-                                        "key": "c2a6e7acabc370ef792ffacc5e2610a9"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "49ers vs Chiefs",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-12-27T16:25:00-05:00",
+                            "time": "2026-12-28T20:15:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 5,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/tmvwwb1784760068.jpg",
                             "logo": "",
-                            "homeTeam": "49ers",
-                            "awayTeam": "Chiefs",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
+                            "homeTeam": "Giants",
+                            "awayTeam": "Lions",
+                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lgsgkr1546168257.png/medium",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/i9muak1784751331.png/medium",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
                             "note": "",
                             "servers": [
-                                {
-                                    "name": "ESPN 5 CL",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn5cl",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn5",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDU5NjEwIiwic2lwIjoiODQuMjMzLjIzNC4yMDkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvTVRWX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiMGVlNzA1ZDUwZTMxZmI0MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODhdfQ==.1xrntniILseqyR1dLIlape-K5aaht25EoZSdRiahc4vqSyXeUoR3vjzByzm-iMdfegHu4hBdzrTZPPCY_tz_pw==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
-                                    "clearkey": {
-                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
-                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Jaguars vs Cowboys",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-12-27T20:20:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 14,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Jaguars",
-                            "awayTeam": "Cowboys",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 2 CL",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn2cl",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
                                 {
                                     "name": "ESPN 2 AR",
                                     "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn2ar",
@@ -302,8 +456,8 @@
                                     "userAgent": ""
                                 },
                                 {
-                                    "name": "Universo",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Duniverso",
+                                    "name": "ESPN Deportes",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despndeportes",
                                     "type": "iframe",
                                     "quality": "720p",
                                     "active": true,
@@ -312,688 +466,25 @@
                                     "channelLogo": ""
                                 },
                                 {
-                                    "name": "Universo HD",
-                                    "url": "https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(universo-east)/master.mpd",
-                                    "type": "clearkey",
+                                    "name": "ESPN DEPORTES HD",
+                                    "url": "https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes&code=us&user=cdnlivetv&plan=free",
+                                    "type": "embed",
                                     "quality": "720p",
                                     "active": true,
                                     "languages": [],
                                     "customLanguages": "",
-                                    "channelLogo": "https://i.ibb.co/2SYRLkw/nbc-universo.png",
-                                    "clearkey": {
-                                        "keyId": "96b67fa09140329a89b7a1ead134eda3",
-                                        "key": "c618d32c56cdc6cad8330eb98507ca3f"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": ""
-                }
-            ]
-        },
-        {
-            "id": "football",
-            "name": "Football",
-            "icon": "⚽",
-            "leagues": [
-                {
-                    "name": "Premier League",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Crystal Palace vs Arsenal",
-                            "league": "Premier League",
-                            "code": "ENG",
-                            "time": "2026-12-27T14:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 3,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/plpoew1784549417.jpg",
-                            "logo": "",
-                            "homeTeam": "Crystal Palace",
-                            "awayTeam": "Arsenal",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png/medium",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney+",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddisney4",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "HBO Max",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dmax2",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN CL",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn1cl",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN AR",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despnar",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN FL AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDU5NjEwIiwic2lwIjoiODQuMjMzLjIzNC4yMDkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvTVRWX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiMGVlNzA1ZDUwZTMxZmI0MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODhdfQ==.1xrntniILseqyR1dLIlape-K5aaht25EoZSdRiahc4vqSyXeUoR3vjzByzm-iMdfegHu4hBdzrTZPPCY_tz_pw==/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/T5YBc3cB/ESPN-1-Argentina.png",
-                                    "clearkey": {
-                                        "keyId": "d079ffa3757e8335611fc48be6ba47ff",
-                                        "key": "05059d1cb21b6708a55e9c26fb38e2f3"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN AR HD",
-                                    "url": "https://a19095b072504a86808dd0be541a700f.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1104/1104_ESPN_ARGENTINA_HD_DASH/manifest.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343656/cxuieragbu4epuhxo7in.png",
-                                    "clearkey": {
-                                        "keyId": "606d3b409c063e56b5e2be3ea2226080",
-                                        "key": "bc68305fdf7067d9e23785374dedc145"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN AR HD 60FPS",
-                                    "url": "http://181.205.130.194:4000/play/a0fh",
-                                    "type": "m3u8",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/T5YBc3cB/ESPN-1-Argentina.png",
+                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/3840px-ESPN_Deportes.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
                                     "clearkey": null,
                                     "referer": "",
                                     "origin": "",
                                     "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Despn",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN PY HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDU5NjEwIiwic2lwIjoiODQuMjMzLjIzNC4yMDkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvTVRWX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiMGVlNzA1ZDUwZTMxZmI0MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODhdfQ==.1xrntniILseqyR1dLIlape-K5aaht25EoZSdRiahc4vqSyXeUoR3vjzByzm-iMdfegHu4hBdzrTZPPCY_tz_pw==/live/c4eds/ESPN_UY/SA_Live_dash_enc/ESPN_UY.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343656/cxuieragbu4epuhxo7in.png",
-                                    "clearkey": {
-                                        "keyId": "e95fe84b9f73e6655fde711d5c896056",
-                                        "key": "267a0e514deb984803bec43cc607c4cb"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN CO HD",
-                                    "url": "https://b1816077c5854c97966b46adef0bf591.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1106/1106_ESPN_COLOMBIA_HD_DASH/manifest.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://r2.thesportsdb.com/images/media/channel/logo/mq2tu41660762188.png",
-                                    "clearkey": {
-                                        "keyId": "d2f583141e963ab59a5a8ff5d6f725d1",
-                                        "key": "b3f560693c9806e0a7ae93e2eebcc8cf"
-                                    },
-                                    "referer": "",
-                                    "origin": "",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "Telemundo",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dtelemundo",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Telemundo HD",
-                                    "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_telemundo/dash/viya_telemundo.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://r2.thesportsdb.com/images/media/channel/logo/mq2tu41660762188.png",
-                                    "clearkey": {
-                                        "keyId": "a0954e4858cc2c0e7e4c85cc57ccb5d3",
-                                        "key": "fef591636b2732d9624bdfd624dddcc5"
-                                    },
-                                    "referer": "https://www.telemundo.com/",
-                                    "origin": "https://www.telemundo.com",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "Teletica 7",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dteletica7",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
                                 }
                             ],
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2494165-crystal-palace-vs-arsenal"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": ""
-                }
-            ]
-        },
-        {
-            "id": "basketball",
-            "name": "Basketball",
-            "icon": "🏀",
-            "leagues": [
-                {
-                    "name": "NBA",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Thunder vs Rockets",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T15:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 4,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/u2goxk1759233922.jpg",
-                            "logo": "",
-                            "homeTeam": "Thunder",
-                            "awayTeam": "Rockets",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba1",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602100-houston-rockets-vs-oklahoma-city-thunder"
-                        },
-                        {
-                            "title": "Wizards vs Cavaliers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T18:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 6,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/4r9kud1759234248.jpg",
-                            "logo": "",
-                            "homeTeam": "Wizards",
-                            "awayTeam": "Cavaliers",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba2",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602101-cleveland-cavaliers-vs-washington-wizards"
-                        },
-                        {
-                            "title": "Hornets vs Heat",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T18:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 7,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ihcx8v1759233187.jpg",
-                            "logo": "",
-                            "homeTeam": "Hornets",
-                            "awayTeam": "Heat",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba3",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602102-miami-heat-vs-charlotte-hornets"
-                        },
-                        {
-                            "title": "Nets vs Knicks",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T18:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 8,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/z2ki8u1759233994.jpg",
-                            "logo": "",
-                            "homeTeam": "Nets",
-                            "awayTeam": "Knicks",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba4",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602103-new-york-knicks-vs-brooklyn-nets"
-                        },
-                        {
-                            "title": "Bucks vs Magic",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T18:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 9,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k9kbck1759234250.jpg",
-                            "logo": "",
-                            "homeTeam": "Bucks",
-                            "awayTeam": "Magic",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba5",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602104-orlando-magic-vs-milwaukee-bucks"
-                        },
-                        {
-                            "title": "Jazz vs Kings",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T18:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 10,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/znweys1759234561.jpg",
-                            "logo": "",
-                            "homeTeam": "Jazz",
-                            "awayTeam": "Kings",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba6",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602105-sacramento-kings-vs-utah-jazz"
-                        },
-                        {
-                            "title": "Blazers vs Pistons",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 11,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/9l27uv1759233520.jpg",
-                            "logo": "",
-                            "homeTeam": "Blazers",
-                            "awayTeam": "Pistons",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba7",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602106-detroit-pistons-vs-portland-trail-blazers"
-                        },
-                        {
-                            "title": "Hawks vs Spurs",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 12,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/qgk3oa1759233346.jpg",
-                            "logo": "",
-                            "homeTeam": "Hawks",
-                            "awayTeam": "Spurs",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba8",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602107-san-antonio-spurs-vs-atlanta-hawks"
-                        },
-                        {
-                            "title": "Pacers vs Nuggets",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 13,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zoq95q1759233206.jpg",
-                            "logo": "",
-                            "homeTeam": "Pacers",
-                            "awayTeam": "Nuggets",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba9",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602108-denver-nuggets-vs-indiana-pacers"
-                        },
-                        {
-                            "title": "Timberwolves vs Warriors",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T20:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 15,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ohgc0z1759234539.jpg",
-                            "logo": "",
-                            "homeTeam": "Timberwolves",
-                            "awayTeam": "Warriors",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png/medium",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba10",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602109-golden-state-warriors-vs-minnesota-timberwolves"
-                        },
-                        {
-                            "title": "76ers vs Clippers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T21:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 16,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "76ers",
-                            "awayTeam": "Clippers",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba1",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Grizzlies vs Lakers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-27T21:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 17,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Grizzlies",
-                            "awayTeam": "Lakers",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Dnba2",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475609-detroit-lions-vs-new-york-giants"
                         }
                     ],
                     "flagCode": "",
@@ -1003,5 +494,5 @@
             ]
         }
     ],
-    "updated": "2026-12-27 15:09:17"
+    "updated": "2026-12-28 12:08:27"
 }
