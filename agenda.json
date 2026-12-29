@@ -1,184 +1,6 @@
 {
     "sports": [
         {
-            "id": "football",
-            "name": "Football",
-            "icon": "⚽",
-            "leagues": [
-                {
-                    "name": "Primeira Liga",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Marítimo vs Sporting Braga",
-                            "league": "Primeira Liga",
-                            "code": "POR",
-                            "time": "2026-12-28T13:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 1,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/h4vlyw1786719108.jpg",
-                            "logo": "",
-                            "homeTeam": "Marítimo",
-                            "awayTeam": "Sporting Braga",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png/medium",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "DSports",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsports",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSports FHD",
-                                    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3gg2jnixjn/out/v1/e1840e01f3f14563b66bbb944d5cc54c/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
-                                    "clearkey": {
-                                        "keyId": "f8b207c10f3f76aeba32a360ec52b9e4",
-                                        "key": "afad49d20eb39670e93e371c1d669921"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-                                },
-                                {
-                                    "name": "DSports AR",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsportsar",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSPORTS ARG FHD",
-                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
-                                    "clearkey": {
-                                        "keyId": "4f4c3a9912ea752e88f4497864a1bc8b",
-                                        "key": "278128004fe8c6ffb2cd2a0c154a241a"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2514071-mar%c3%adtimo-vs-braga"
-                        },
-                        {
-                            "title": "Porto vs Nacional",
-                            "league": "Primeira Liga",
-                            "code": "POR",
-                            "time": "2026-12-28T15:45:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 2,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/s282zm1786719106.jpg",
-                            "logo": "",
-                            "homeTeam": "Porto",
-                            "awayTeam": "Nacional",
-                            "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png/medium",
-                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png/medium",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "DSports",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsports",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSports FHD",
-                                    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3gg2jnixjn/out/v1/e1840e01f3f14563b66bbb944d5cc54c/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
-                                    "clearkey": {
-                                        "keyId": "f8b207c10f3f76aeba32a360ec52b9e4",
-                                        "key": "afad49d20eb39670e93e371c1d669921"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-                                },
-                                {
-                                    "name": "DSports AR",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream85x.sbs%2Fglobal1.php%3Fchannel%3Ddsportsar",
-                                    "type": "iframe",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSPORTS ARG FHD",
-                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "720p",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png",
-                                    "clearkey": {
-                                        "keyId": "4f4c3a9912ea752e88f4497864a1bc8b",
-                                        "key": "278128004fe8c6ffb2cd2a0c154a241a"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2514070-porto-vs-nacional-de-madeira"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": ""
-                }
-            ]
-        },
-        {
             "id": "basketball",
             "name": "Basketball",
             "icon": "🏀",
@@ -195,7 +17,7 @@
                             "code": "NBA",
                             "time": "2026-12-28T19:30:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 3,
+                            "agendaOrder": 1,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/1zpf2c1759234680.jpg",
                             "logo": "",
                             "homeTeam": "Pelicans",
@@ -231,7 +53,7 @@
                             "code": "NBA",
                             "time": "2026-12-28T20:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 4,
+                            "agendaOrder": 2,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/mjuy3f1759233076.jpg",
                             "logo": "",
                             "homeTeam": "Cavaliers",
@@ -267,7 +89,7 @@
                             "code": "NBA",
                             "time": "2026-12-28T21:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 6,
+                            "agendaOrder": 4,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/zpu2c41759234186.jpg",
                             "logo": "",
                             "homeTeam": "Warriors",
@@ -303,7 +125,7 @@
                             "code": "NBA",
                             "time": "2026-12-28T22:30:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 7,
+                            "agendaOrder": 5,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/ylelzb1759234401.jpg",
                             "logo": "",
                             "homeTeam": "Timberwolves",
@@ -357,7 +179,7 @@
                             "code": "NFL",
                             "time": "2026-12-28T20:15:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 5,
+                            "agendaOrder": 3,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/tmvwwb1784760068.jpg",
                             "logo": "",
                             "homeTeam": "Giants",
@@ -494,5 +316,5 @@
             ]
         }
     ],
-    "updated": "2026-12-28 12:08:27"
+    "updated": "2026-12-28 20:36:53"
 }
